@@ -89,9 +89,13 @@ As opções também estariam associadas às funcionalidades. E cada uma dessas f
 
 ## Desenvolvimento
 
-Para o desenvolvimento do protótipo teste, utilizaremos a **Funcionalidade nº 4: *Respostas automáticas com IA.***.
+Para o desenvolvimento do protótipo teste, utilizaremos as seguintes funcionalidades:
 
-Essa tarefa foi escolhida pois, além de ser resolvido completamente através de **LLMs**, é possível testar o contexto, definir escopo de atuação, capacidades e limitações. Desse modo, é possível definir um prompt completo e estruturado em uma tarefa que atuará em uma tarefa de baixo risco.
+- **Funcionalidade nº 4: *Respostas automáticas com IA***.
+- **Funcionalidade nº 6: *Apoio em revisão de nota***.
+- **Funcionalidade nº 7: *Revisão de Documentos para a Concessão de Benefícios***.
+
+A partir destas tarefas, será possível testar o contexto, definir escopo de atuação, capacidades e limitações. Desse modo, é possível definir um prompt completo e estruturado em uma tarefa que atuará em tarefas de baixo e médio risco.
 
 ### Prompt Protótipo
 
