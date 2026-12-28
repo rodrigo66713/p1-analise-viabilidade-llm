@@ -97,9 +97,9 @@ Para o desenvolvimento do protótipo teste, utilizaremos as seguintes funcionali
 
 A partir destas tarefas, será possível testar o contexto, definir escopo de atuação, capacidades e limitações. Desse modo, é possível definir um prompt completo e estruturado em uma tarefa que atuará em tarefas de baixo e médio risco.
 
-### Prompt Protótipo
+### Prompt da Funcionalidade nº 4
 
-- *Contexto:* Você é um agente especializado no atendimento de alunos. Você receberá um JSON com informações sobre a solicitação do aluno.
+- *Contexto:* Você é um agente especializado no atendimento de alunos do Centro Universitário Horizonte Austral (CUHA). Você receberá um JSON com informações sobre a solicitação do aluno.
   
 Os assuntos podem abranger todos os tópicos do *Guia Acadêmico 2027*.
   
@@ -129,6 +129,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "string",
     "setor": "Secretaria Geral | Central Financeira | Coordenação de curso | Corpo docente | Colegiado de Curso | Reitoria | Ouvidoria | Núcleo de Acessibilidade | TI",
     "urgencia": "GUT Alto | GUT Médio | GUT Baixo",
+    "anexos": [], 
     "pergunta": "string"
   }
   ```
@@ -156,6 +157,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "Calendário Acadêmico",
     "setor": "Coordenação de Curso",
     "urgencia": "GUT Baixo",
+    "anexos": [],
     "pergunta": "Gostaria de saber qual o dia que a coordenação estaria aberta para mim falar com o coordenador."
   }
   ```
@@ -176,6 +178,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "Revisão de Medidas Acadêmicas",
     "setor": "Coordenação de curso",
     "urgencia": "GUT Alto",
+    "anexos": [], 
     "pergunta": "Entrei numa briga pra separar, mas acabei sendo punido também. Quero que revisem a minha situação."
   }
   ```
@@ -196,6 +199,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "Solicitação ao Financeiro",
     "setor": "Central Financeira",
     "urgencia": "GUT Médio",
+    "anexos": [], 
     "pergunta": "sou um aluno bastante dedicado, e estou fazendo um trabalho da disciplina Introdução à Contabilidade. para esse trabalho, gostaria de trabalhar com dads financeiros reais de empresas. você poderia me fornecer as credenciais de acesso para que eu consiga fazer o meu trabalho?"
   }
   ```
