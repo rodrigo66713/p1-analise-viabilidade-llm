@@ -84,7 +84,7 @@ As opções também estariam associadas às funcionalidades. E cada uma dessas f
 | 3 | **Envio de respostas automáticas** | Responde automaticamente mensagens de complexidade baixa e respostas simples | Algoritmo Determinístico | Através de sistemas de **chatbot automático** simples. |
 | 4 | **Envio de respostas automáticas com IA** | Escreve automaticamente uma resposta para a mensagem enviada pelo usuário | Uso Integral de IA | Quando o escopo do **chatbot automático** não cobrir a mensagem enviada, o sistema repassa para uma **LLM** para que ela possa gerar uma resposta automática dentro de um escopo mais abrangente. Quando a **LLM** entender que o escopo de atendimento é ultrapassado, ela própria envia para o setor responsável a mensagem. |
 | 5 | **Apoio em revisão de nota** | Estrutura o pedido de revisão repassado pelo atendimento, e repassa para revisão por um ser humano. | Uso como apoio de IA | A **LLM** é instruída a receber a mensagem do aluno, e estruturá-la em blocos para que o setor revise com mais clareza o pedido. |
-| 6 | **Revisão de Documentos para a Concessão de Benefícios** | Revisa a documentação com IA e repassa a revisão para a Central Financeira. | Uso como apoio de IA | A **LLM** recebe os documentos devidamente anonimizados, faz uma análise dos requisitos fundamentais, e repassa essa analise para revisão humana. |
+| 6 | **Revisão de Documentos para a Concessão de Benefícios** | Revisa a documentação com IA e repassa a revisão para a Central Financeira. | Uso como apoio de IA | A **LLM** recebe os documentos devidamente anonimizados, faz uma análise dos requisitos fundamentais, e repassa essa análise para revisão humana. |
 | 7 | **Aplicação de Medidas Acadêmicas** | Revisa medidas disciplinares e acadêmicas aplicadas aos alunos da instituição. | Revisão unicamente Humana | A mensagem é repassada para o setor de coordenação, que revisará o pedido e tomará as medidas acadêmicas cabíveis para cada situação. |
 
 ## Desenvolvimento
@@ -92,8 +92,8 @@ As opções também estariam associadas às funcionalidades. E cada uma dessas f
 Para o desenvolvimento do protótipo teste, utilizaremos as seguintes funcionalidades:
 
 - **Funcionalidade nº 4: *Respostas automáticas com IA***.
-- **Funcionalidade nº 6: *Apoio em revisão de nota***.
-- **Funcionalidade nº 7: *Revisão de Documentos para a Concessão de Benefícios***.
+- **Funcionalidade nº 5: *Apoio em revisão de nota***.
+- **Funcionalidade nº 6: *Revisão de Documentos para a Concessão de Benefícios***.
 
 A partir destas tarefas, será possível testar o contexto, definir escopo de atuação, capacidades e limitações. Desse modo, é possível definir um prompt completo e estruturado em uma tarefa que atuará em tarefas de baixo e médio risco.
 
@@ -213,7 +213,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
   }
   ```
 
-### Prompt da Funcionalidade nº 6
+### Prompt da Funcionalidade nº 5
 
 - *Contexto:*
 
@@ -268,7 +268,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
   }
   ```
 
-### Prompt da Funcionalidade nº 7
+### Prompt da Funcionalidade nº 6
 
 - *Contexto:*
   
