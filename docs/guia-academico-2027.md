@@ -25,6 +25,8 @@
   - [5.2 Descontos e atrasos](#52-descontos-e-atrasos)
   - [5.3 Cancelamento e reembolso](#53-cancelamento-e-reembolso)
   - [5.4 Negociação, bolsas e financiamentos](#54-negociação-bolsas-e-financiamentos)
+  - [5.5 Documentos para concessão de benefícios financeiros](#55-documentos-para-concessão-de-benefícios-financeiros)
+  - [5.6 Análise dos documentos e prazos](#56-análise-dos-documentos-e-prazos)
 - [6. Regras do Calendário Acadêmico: Frequência e Avaliações](#6-regras-do-calendário-acadêmico-frequência-e-avaliações)
   - [6.1 Frequência](#61-frequência)
   - [6.2 Composição da nota](#62-composição-da-nota)
@@ -257,6 +259,30 @@ Durante o período de ajuste, o estudante pode incluir ou excluir disciplinas pe
 1. A Central Financeira pode propor acordo de pagamento de parcelas vencidas, com parcelamento em até 6 vezes e isenção de até 50% dos juros e da multa.
 2. Bolsas e descontos institucionais (mérito, convênio, irmãos, indicação) **não são cumulativos**: vale o de maior valor. Eles exigem adimplência e frequência mínima de 75% para serem mantidos.
 3. A concessão de bolsa é renovada semestralmente, mediante rematrícula e desempenho acadêmico mínimo (média semestral igual ou superior a 7,0).
+
+### 5.5 Documentos para concessão de benefícios financeiros
+
+O pedido de benefício é feito pelo Portal, no requerimento **Benefício financeiro**, com os documentos abaixo. Os arquivos seguem as regras de envio da seção 4.2.
+
+| Benefício | Documentos necessários |
+| --- | --- |
+| **Desconto de pontualidade** | Nenhum. O desconto é aplicado automaticamente |
+| **Desconto de pagamento semestral à vista** | Nenhum. Basta escolher a opção no Portal, no prazo da seção 5.2 |
+| **Bolsa de mérito** | Documento de identidade e CPF. Histórico escolar do Ensino Médio ou, para veteranos, histórico acadêmico. Resultado do processo seletivo, para ingressantes |
+| **Desconto de convênio** | Documento de identidade e CPF. Declaração da empresa ou entidade conveniada, emitida nos últimos 60 dias. Comprovante de vínculo (contracheque, crachá ou carteira funcional) |
+| **Desconto para irmãos** | Documento de identidade e CPF. Comprovante de matrícula ativa do irmão no CUHA. Certidões de nascimento ou outro documento que comprove o parentesco |
+| **Desconto de indicação** | Documento de identidade e CPF. Nome e número de matrícula do estudante que indicou. A indicação só vale se a matrícula do indicado for efetivada |
+| **Negociação de parcelas vencidas** | Documento de identidade e CPF do titular do contrato. Termo de acordo assinado eletronicamente. Comprovante de renda ou declaração de dificuldade financeira, quando o pedido for de isenção de juros e multa acima de 25% |
+
+### 5.6 Análise dos documentos e prazos
+
+1. A **Central Financeira** confere os documentos e analisa os pedidos de benefício. A Secretaria Geral continua responsável apenas pelos documentos da matrícula (seção 4.2).
+2. A **conferência dos documentos** é feita em até **3 dias úteis** após o envio. Se faltar algum documento ou ele estiver ilegível, o estudante é avisado pelo Portal e tem **10 dias corridos** para reenviar. Durante esse tempo o prazo de análise fica suspenso.
+3. Com a documentação completa, a **decisão** sai em até **10 dias úteis** para bolsas e descontos institucionais, e em até **5 dias úteis** para negociação de parcelas vencidas.
+4. O resultado é comunicado pelo Portal e pelo e-mail institucional (seção 8.2).
+5. Os pedidos de bolsa e desconto institucional devem ser feitos até o fim do **ajuste de matrícula** de cada semestre. As renovações são pedidas durante a rematrícula. Pedidos feitos depois valem a partir da parcela seguinte à aprovação.
+6. O estudante pode recorrer da decisão à **Reitoria**, pelo Portal, em até **5 dias úteis** após a comunicação, com resposta em até 10 dias úteis.
+7. A apresentação de documento falso ou adulterado cancela o benefício e sujeita o estudante às medidas da seção 11.2.
 
 ## 6. Regras do Calendário Acadêmico: Frequência e Avaliações
 
