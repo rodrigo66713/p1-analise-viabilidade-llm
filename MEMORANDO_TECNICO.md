@@ -75,6 +75,30 @@ As opções também estariam associadas às funcionalidades. E cada uma dessas f
 3. Algoritmos Determinísticos;
 4. Revisão unicamente Humana.
 
+### Tópicos para o seletor *Assunto*
+
+| Categoria | Setor | Urgência | Resolução |
+| --- | --- | --- | --- |
+| Calendário Acadêmico | Secretaria Geral | GUT Baixo | Determinístico |
+| Matrícula e Rematrícula | Secretaria Geral | GUT Alto | IA integral |
+| Cancelamento e Trancamento | Secretaria Geral | GUT Alto | IA integral |
+| Documentos, Diploma e Dados Cadastrais | Secretaria Geral | GUT Baixo | Determinístico |
+| Aproveitamento de Estudos e Transferências | Secretaria Geral | GUT Médio | Humana |
+| Mensalidades e Boletos | Central Financeira | GUT Médio | Determinístico |
+| Problemas no Pagamento e Reembolso | Central Financeira | GUT Alto | Humana |
+| Concessão de Benefício Financeiro | Central Financeira | GUT Alto | Apoio de IA |
+| Frequência, Provas e Segunda Chamada | Coordenação de curso | GUT Alto | IA integral |
+| Pedido de Revisão de Nota | Corpo docente | GUT Alto | Apoio de IA |
+| Recurso de Revisão de Nota | Colegiado de Curso | GUT Alto | Humana |
+| Revisão de Medidas Acadêmicas | Coordenação de curso | GUT Alto | Humana |
+| Atividades Complementares | Coordenação de curso | GUT Baixo | Humana |
+| Acesso ao AVA e ao Portal | TI | GUT Alto | Determinístico |
+| Acessibilidade e Regime Domiciliar | Núcleo de Acessibilidade | GUT Alto | Humana |
+| Recurso de Benefício Financeiro | Reitoria | GUT Médio | Humana |
+| Denúncia de Assédio ou Discriminação | Ouvidoria | GUT Alto | Humana |
+| Reclamações, Sugestões e Elogios | Ouvidoria | GUT Baixo | Humana |
+| Outro (o aluno descreve o assunto) | Definido pelo atendimento | Definida pelo atendimento | Humana |
+
 ## Funcionalidades
 
 | Nº | Funcionalidade | Descrição da Funcionalidade | Algoritmo de Resolução | Descrição da Solução |
