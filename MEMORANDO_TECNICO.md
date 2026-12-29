@@ -129,10 +129,17 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "string",
     "setor": "Secretaria Geral | Central Financeira | Coordenação de curso | Corpo docente | Colegiado de Curso | Reitoria | Ouvidoria | Núcleo de Acessibilidade | TI",
     "urgencia": "GUT Alto | GUT Médio | GUT Baixo",
-    "anexos": [], 
+    "anexos": [{
+      "nome": "string",
+      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "conteudo": "string" 
+    }], 
     "pergunta": "string"
   }
   ```
+
+  - O valor de *"anexos"* pode conter nenhum, um ou mais itens.
+  - O valor de *"anexos"[ "conteúdo" ]* é a leitura feita por OCR de documentos.
 
   O formato da resposta deve ser exclusivamente um JSON. Siga o seguinte modelo:
   
@@ -250,12 +257,17 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "Pedido de Revisão de Nota",
     "setor": "Corpo docente",
     "urgencia": "GUT Alto",
-    "anexos": [], 
+    "anexos": [{
+      "nome": "string",
+      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "conteudo": "string" 
+    }], 
     "pergunta": "string"
   }
   ```
 
   - O valor de *"anexos"* pode conter nenhum, um ou mais itens.
+  - O valor de *"anexos"[ "conteúdo" ]* é a leitura feita por OCR de documentos.
 
   **Formato de Saída:** Já o formato de saída deve seguir o seguinte modelo:
   
@@ -301,26 +313,40 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "assunto": "Concessão de Benefício Financeiro",
     "setor": "Central Financeira",
     "urgencia": "GUT Alto",
-    "anexos": [], 
+    "anexos": [{
+      "nome": "string",
+      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "conteudo": "string" 
+    }], 
     "pergunta": "string"
   }
   ```
   
   - O valor de *"anexos"* pode conter nenhum, um ou mais itens.
+  - O valor de *"anexos"[ "conteúdo" ]* é a leitura feita por OCR de documentos.
 
   **Formato de Saída:** Já o formato de saída deve seguir o seguinte modelo:
   
   ```json
   {
     "tipo_concessao": "string",
-    "doc_necessarios": [], 
-    "doc_faltantes": [],
-    "status": "Completo Incompleto Ilegivel", 
+    "doc_necessarios": [{
+      "nome": "string",
+      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "conteudo": "string" 
+    }], 
+    "doc_faltantes": [{
+      "nome": "string",
+      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "conteudo": "string" 
+    }],
+    "status": "Completo | Incompleto | Ilegivel", 
     "analise": "string"
   }
   ```
   
   - Os valores de *"doc_necessarios"* e *"doc_faltantes"* podem conter nenhum, um ou mais itens;
+  - Os valores de *"doc_necessarios"[ "conteúdo" ]* e *"doc_faltantes"[ "conteúdo" ]* são leituras feitas por OCR de documentos.
   - Não crie mais nenhum par de chave:valor além das instruídas;
   - Utilize somente o escopo do objeto JSON para responder;
   - Utilize somente o tipo especificado para cada valor.
