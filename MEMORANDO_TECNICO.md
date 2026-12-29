@@ -131,7 +131,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "urgencia": "GUT Alto | GUT Médio | GUT Baixo",
     "anexos": [{
       "nome": "string",
-      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "tipo_arquivo": ".pdf | .jpg | .png", 
       "conteudo": "string" 
     }], 
     "pergunta": "string"
@@ -259,7 +259,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "urgencia": "GUT Alto",
     "anexos": [{
       "nome": "string",
-      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "tipo_arquivo": ".pdf | .jpg | .png", 
       "conteudo": "string" 
     }], 
     "pergunta": "string"
@@ -315,7 +315,7 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "urgencia": "GUT Alto",
     "anexos": [{
       "nome": "string",
-      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "tipo_arquivo": ".pdf | .jpg | .png", 
       "conteudo": "string" 
     }], 
     "pergunta": "string"
@@ -332,12 +332,12 @@ Para o caso de estar dentro do escopo, responda-os de maneira amigável e concis
     "tipo_concessao": "string",
     "doc_necessarios": [{
       "nome": "string",
-      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "tipo_arquivo": ".pdf | .jpg | .png", 
       "conteudo": "string" 
     }], 
     "doc_faltantes": [{
       "nome": "string",
-      "tipo_arquivo": ".pdf | .jpg | .jpeg | .png | .heic | .doc | .docx | .tif | .tiff", 
+      "tipo_arquivo": ".pdf | .jpg | .png", 
       "conteudo": "string" 
     }],
     "status": "Completo | Incompleto | Ilegivel", 
